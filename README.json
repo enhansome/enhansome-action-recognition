@@ -42,7 +42,7 @@
                 "open_issues": 154,
                 "owner": "kenshohara",
                 "repo": "3D-ResNets-PyTorch",
-                "stars": 4039,
+                "stars": 4038,
                 "topics": [
                   "action-recognition",
                   "computer-vision",
@@ -467,7 +467,7 @@
                     "open_issues": 318,
                     "owner": "open-mmlab",
                     "repo": "mmaction2",
-                    "stars": 5208,
+                    "stars": 5210,
                     "topics": [
                       "action-recognition",
                       "ava",
@@ -507,7 +507,7 @@
                     "open_issues": 154,
                     "owner": "kenshohara",
                     "repo": "3D-ResNets-PyTorch",
-                    "stars": 4039,
+                    "stars": 4038,
                     "topics": [
                       "action-recognition",
                       "computer-vision",
@@ -558,7 +558,7 @@
                     "open_issues": 57,
                     "owner": "open-mmlab",
                     "repo": "mmaction",
-                    "stars": 1877,
+                    "stars": 1876,
                     "topics": [
                       "action-detection",
                       "action-recognition",
@@ -1017,7 +1017,7 @@
                 "open_issues": 18,
                 "owner": "yjxiong",
                 "repo": "action-detection",
-                "stars": 645,
+                "stars": 644,
                 "topics": [
                   "action-detection",
                   "action-recognition",
@@ -1584,7 +1584,7 @@
                 "open_issues": 246,
                 "owner": "microsoft",
                 "repo": "VoTT",
-                "stars": 4426,
+                "stars": 4427,
                 "topics": [
                   "annotation-tool",
                   "cntk",
@@ -1658,7 +1658,7 @@
                 "open_issues": 1977,
                 "owner": "pjreddie",
                 "repo": "darknet",
-                "stars": 26523,
+                "stars": 26522,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:30:12.713Z"
@@ -1768,7 +1768,7 @@
                 "open_issues": 159,
                 "owner": "msracver",
                 "repo": "Deformable-ConvNets",
-                "stars": 4120,
+                "stars": 4121,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:30:12.713Z"
@@ -1872,7 +1872,7 @@
                 "open_issues": 360,
                 "owner": "CMU-Perceptual-Computing-Lab",
                 "repo": "openpose",
-                "stars": 34622,
+                "stars": 34624,
                 "topics": [
                   "caffe",
                   "computer-vision",
@@ -1973,11 +1973,11 @@
                 "id": 126897385,
                 "language": "Python",
                 "license": "LGPL-3.0",
-                "last_commit": "2026-11-27T15:38:58Z",
-                "open_issues": 59,
+                "last_commit": "2026-11-30T22:22:19Z",
+                "open_issues": 69,
                 "owner": "DeepLabCut",
                 "repo": "DeepLabCut",
-                "stars": 5848,
+                "stars": 5850,
                 "topics": [
                   "animal-pose-estimation",
                   "behavior-analysis",
@@ -2063,7 +2063,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T21:38:17.144Z",
+    "last_updated": "2026-12-01T04:35:05.205Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of action recognition and related area resources",
