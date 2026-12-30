@@ -18,10 +18,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-03-16T11:07:10Z",
-                "open_issues": 445,
+                "open_issues": 448,
                 "owner": "facebookresearch",
                 "repo": "SlowFast",
-                "stars": 7454,
+                "stars": 7458,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:30:12.713Z"
@@ -42,7 +42,7 @@
                 "open_issues": 154,
                 "owner": "kenshohara",
                 "repo": "3D-ResNets-PyTorch",
-                "stars": 4038,
+                "stars": 4035,
                 "topics": [
                   "action-recognition",
                   "computer-vision",
@@ -70,7 +70,7 @@
                 "open_issues": 39,
                 "owner": "facebookresearch",
                 "repo": "video-nonlocal-net",
-                "stars": 1990,
+                "stars": 1988,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:30:12.713Z"
@@ -91,7 +91,7 @@
                 "open_issues": 95,
                 "owner": "google-deepmind",
                 "repo": "kinetics-i3d",
-                "stars": 1841,
+                "stars": 1840,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:30:12.713Z"
@@ -112,7 +112,7 @@
                 "open_issues": 39,
                 "owner": "yjxiong",
                 "repo": "temporal-segment-networks",
-                "stars": 1578,
+                "stars": 1576,
                 "topics": [
                   "action-recognition",
                   "temporal-segment-networks",
@@ -200,7 +200,7 @@
                 "open_issues": 63,
                 "owner": "zhoubolei",
                 "repo": "TRN-pytorch",
-                "stars": 789,
+                "stars": 788,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:30:12.713Z"
@@ -242,7 +242,7 @@
                 "open_issues": 38,
                 "owner": "feichtenhofer",
                 "repo": "twostreamfusion",
-                "stars": 715,
+                "stars": 714,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:30:12.713Z"
@@ -350,7 +350,7 @@
                 "open_issues": 13,
                 "owner": "amazon-science",
                 "repo": "long-short-term-transformer",
-                "stars": 140,
+                "stars": 142,
                 "topics": [
                   "online-action-detection",
                   "video-analysis",
@@ -443,10 +443,10 @@
                     "language": "Python",
                     "license": "Apache-2.0",
                     "last_commit": "2026-03-16T11:07:10Z",
-                    "open_issues": 445,
+                    "open_issues": 448,
                     "owner": "facebookresearch",
                     "repo": "SlowFast",
-                    "stars": 7454,
+                    "stars": 7458,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:30:12.713Z"
@@ -463,11 +463,11 @@
                     "id": 278810244,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-03-18T04:04:49Z",
-                    "open_issues": 318,
+                    "last_commit": "2026-12-22T03:09:52Z",
+                    "open_issues": 320,
                     "owner": "open-mmlab",
                     "repo": "mmaction2",
-                    "stars": 5212,
+                    "stars": 5228,
                     "topics": [
                       "action-recognition",
                       "ava",
@@ -507,7 +507,7 @@
                     "open_issues": 154,
                     "owner": "kenshohara",
                     "repo": "3D-ResNets-PyTorch",
-                    "stars": 4038,
+                    "stars": 4035,
                     "topics": [
                       "action-recognition",
                       "computer-vision",
@@ -558,7 +558,7 @@
                     "open_issues": 57,
                     "owner": "open-mmlab",
                     "repo": "mmaction",
-                    "stars": 1876,
+                    "stars": 1875,
                     "topics": [
                       "action-detection",
                       "action-recognition",
@@ -639,7 +639,7 @@
                     "open_issues": 2,
                     "owner": "epic-kitchens",
                     "repo": "epic-kitchens-100-annotations",
-                    "stars": 177,
+                    "stars": 179,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:30:12.713Z"
@@ -989,7 +989,7 @@
                 "open_issues": 0,
                 "owner": "yysijie",
                 "repo": "st-gcn",
-                "stars": 1766,
+                "stars": 1768,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:30:12.713Z"
@@ -1243,7 +1243,7 @@
                 "open_issues": 0,
                 "owner": "wanglimin",
                 "repo": "Actionness-Estimation",
-                "stars": 30,
+                "stars": 29,
                 "topics": [
                   "action-detection",
                   "actionness-estimation",
@@ -1275,7 +1275,7 @@
                 "open_issues": 0,
                 "owner": "gurkirt",
                 "repo": "realtime-action-detection",
-                "stars": 320,
+                "stars": 321,
                 "topics": [
                   "action-detection",
                   "action-recognition",
@@ -1501,7 +1501,7 @@
                 "open_issues": 6,
                 "owner": "jinwchoi",
                 "repo": "awesome-action-recognition",
-                "stars": 4050,
+                "stars": 4052,
                 "topics": [
                   "action-classification",
                   "action-detection",
@@ -1556,7 +1556,7 @@
                 "open_issues": 23,
                 "owner": "shahroudy",
                 "repo": "NTURGB-D",
-                "stars": 888,
+                "stars": 889,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:30:12.713Z"
@@ -1584,7 +1584,7 @@
                 "open_issues": 246,
                 "owner": "microsoft",
                 "repo": "VoTT",
-                "stars": 4427,
+                "stars": 4422,
                 "topics": [
                   "annotation-tool",
                   "cntk",
@@ -1620,7 +1620,7 @@
                 "open_issues": 91,
                 "owner": "cvondrick",
                 "repo": "vatic",
-                "stars": 615,
+                "stars": 614,
                 "topics": [
                   "computer-vision",
                   "video",
@@ -1679,7 +1679,7 @@
                 "open_issues": 331,
                 "owner": "facebookresearch",
                 "repo": "Detectron",
-                "stars": 26327,
+                "stars": 26314,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:30:12.713Z"
@@ -1700,7 +1700,7 @@
                 "open_issues": 331,
                 "owner": "facebookresearch",
                 "repo": "Detectron",
-                "stars": 26327,
+                "stars": 26314,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:30:12.713Z"
@@ -1747,7 +1747,7 @@
                 "open_issues": 28,
                 "owner": "fizyr",
                 "repo": "keras-retinanet",
-                "stars": 4379,
+                "stars": 4377,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:30:12.713Z"
@@ -1768,7 +1768,7 @@
                 "open_issues": 159,
                 "owner": "msracver",
                 "repo": "Deformable-ConvNets",
-                "stars": 4121,
+                "stars": 4120,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:30:12.713Z"
@@ -1789,7 +1789,7 @@
                 "open_issues": 143,
                 "owner": "ShaoqingRen",
                 "repo": "faster_rcnn",
-                "stars": 2836,
+                "stars": 2839,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:30:12.713Z"
@@ -1872,7 +1872,7 @@
                 "open_issues": 360,
                 "owner": "CMU-Perceptual-Computing-Lab",
                 "repo": "openpose",
-                "stars": 34630,
+                "stars": 34685,
                 "topics": [
                   "caffe",
                   "computer-vision",
@@ -1914,7 +1914,7 @@
                 "open_issues": 304,
                 "owner": "MVIG-SJTU",
                 "repo": "AlphaPose",
-                "stars": 8632,
+                "stars": 8642,
                 "topics": [
                   "accurate",
                   "alpha-pose",
@@ -1956,7 +1956,7 @@
                 "open_issues": 151,
                 "owner": "facebookresearch",
                 "repo": "DensePose",
-                "stars": 7258,
+                "stars": 7254,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:30:12.713Z"
@@ -1973,11 +1973,11 @@
                 "id": 126897385,
                 "language": "Python",
                 "license": "LGPL-3.0",
-                "last_commit": "2026-12-02T10:53:47Z",
-                "open_issues": 55,
+                "last_commit": "2026-12-18T14:40:24Z",
+                "open_issues": 76,
                 "owner": "DeepLabCut",
                 "repo": "DeepLabCut",
-                "stars": 5853,
+                "stars": 5891,
                 "topics": [
                   "animal-pose-estimation",
                   "behavior-analysis",
@@ -2009,7 +2009,7 @@
                 "open_issues": 107,
                 "owner": "ZheC",
                 "repo": "Realtime_Multi-Person_Pose_Estimation",
-                "stars": 5124,
+                "stars": 5123,
                 "topics": [
                   "caffe",
                   "computer-vision",
@@ -2063,7 +2063,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T12:21:28.567Z",
+    "last_updated": "2026-12-30T04:02:03.106Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of action recognition and related area resources",
@@ -2075,7 +2075,7 @@
       "open_issues": 6,
       "owner": "jinwchoi",
       "repo": "awesome-action-recognition",
-      "stars": 4050,
+      "stars": 4052,
       "topics": [
         "action-classification",
         "action-detection",
